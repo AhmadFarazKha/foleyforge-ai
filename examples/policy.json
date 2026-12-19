@@ -1,0 +1,15 @@
+{
+  "policy": {
+    "target_lufs": -14.0,
+    "true_peak_dbtp": -1.0,
+    "dialogue_lufs": -16.0,
+    "ambience_lufs": -28.0,
+    "foley_lufs": -22.0,
+    "music_lufs": -24.0,
+    "duck_db": 6.0,
+    "duck_attack_s": 0.25,
+    "duck_release_s": 0.6,
+    "cue_max_cps": 20.0,
+    "masking_margin_db": 8.0
+  }
+}

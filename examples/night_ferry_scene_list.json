@@ -1,0 +1,245 @@
+{
+  "project": "The Night Ferry Bell (original fictional short)",
+  "scenes": [
+    {
+      "id": "S01",
+      "scene_intent": "Monsoon dusk: a courier shelters under a tin awning, letter in hand",
+      "duration_s": 8,
+      "environment": "rain_street",
+      "mood": "tense",
+      "intensity": 0.8,
+      "dialogue": [
+        {
+          "speaker": "Courier",
+          "at_s": 4.0,
+          "duration_s": 2.0,
+          "line": "The ferry leaves at nine. I will make it."
+        }
+      ],
+      "actions": [
+        {
+          "action": "umbrella_open",
+          "at_s": 0.8,
+          "intensity": 0.7,
+          "screen_x": -0.4
+        },
+        {
+          "action": "footsteps_gravel",
+          "at_s": 2.0,
+          "intensity": 0.6,
+          "screen_x": -0.2
+        },
+        {
+          "action": "bicycle_bell",
+          "at_s": 6.8,
+          "intensity": 0.5,
+          "screen_x": 0.7
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "scene_intent": "Inside the old post office, the clerk unfolds the sealed letter",
+      "duration_s": 7,
+      "environment": "interior_room",
+      "mood": "warm",
+      "intensity": 0.4,
+      "dialogue": [
+        {
+          "speaker": "Clerk",
+          "at_s": 2.2,
+          "duration_s": 2.8,
+          "line": "This seal has not been used in twenty years."
+        }
+      ],
+      "actions": [
+        {
+          "action": "keys_jangle",
+          "at_s": 0.6,
+          "intensity": 0.5,
+          "screen_x": 0.3
+        },
+        {
+          "action": "paper_rustle",
+          "at_s": 1.4,
+          "intensity": 0.6,
+          "screen_x": 0.0
+        },
+        {
+          "action": "glass_clink",
+          "at_s": 5.6,
+          "intensity": 0.4,
+          "screen_x": -0.5
+        }
+      ],
+      "music": {
+        "style": "soft solo piano",
+        "intensity": 0.4
+      }
+    },
+    {
+      "id": "S03",
+      "scene_intent": "The courier cuts through the closing market, stalls packing up",
+      "duration_s": 7,
+      "environment": "market_day",
+      "mood": "urgent",
+      "intensity": 0.7,
+      "dialogue": [
+        {
+          "speaker": "Vendor",
+          "at_s": 4.0,
+          "duration_s": 1.6,
+          "line": "Mind the crates, son!"
+        }
+      ],
+      "actions": [
+        {
+          "action": "footsteps_gravel",
+          "at_s": 0.5,
+          "intensity": 0.8,
+          "screen_x": -0.6
+        },
+        {
+          "action": "cloth_rustle",
+          "at_s": 2.6,
+          "intensity": 0.6,
+          "screen_x": 0.1
+        },
+        {
+          "action": "glass_clink",
+          "at_s": 3.4,
+          "intensity": 0.7,
+          "screen_x": 0.5
+        },
+        {
+          "action": "whoosh",
+          "at_s": 5.8,
+          "intensity": 0.7,
+          "screen_x": 0.8
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "scene_intent": "Harbour: the ferry bell tolls as thunder rolls over the water",
+      "duration_s": 8,
+      "environment": "harbour",
+      "mood": "tense",
+      "intensity": 0.75,
+      "dialogue": [
+        {
+          "speaker": "Captain",
+          "at_s": 4.2,
+          "duration_s": 2.4,
+          "line": "Last crossing tonight. Step aboard."
+        }
+      ],
+      "actions": [
+        {
+          "action": "bell",
+          "at_s": 1.0,
+          "intensity": 0.8,
+          "screen_x": 0.2
+        },
+        {
+          "action": "footsteps_wood",
+          "at_s": 2.4,
+          "intensity": 0.6,
+          "screen_x": -0.3
+        },
+        {
+          "action": "thunder",
+          "at_s": 4.8,
+          "intensity": 0.85,
+          "screen_x": 0.0
+        },
+        {
+          "action": "splash",
+          "at_s": 7.0,
+          "intensity": 0.6,
+          "screen_x": 0.6
+        }
+      ],
+      "music": {
+        "style": "low strings swell",
+        "intensity": 0.6
+      }
+    },
+    {
+      "id": "S05",
+      "scene_intent": "Station hall next morning: the reply is already waiting",
+      "duration_s": 7,
+      "environment": "train_station",
+      "mood": "neutral",
+      "intensity": 0.5,
+      "dialogue": [
+        {
+          "speaker": "Courier",
+          "at_s": 3.4,
+          "duration_s": 2.2,
+          "line": "She answered. She actually answered."
+        }
+      ],
+      "actions": [
+        {
+          "action": "metal_clang",
+          "at_s": 0.7,
+          "intensity": 0.6,
+          "screen_x": -0.7
+        },
+        {
+          "action": "zipper",
+          "at_s": 2.2,
+          "intensity": 0.5,
+          "screen_x": 0.0
+        },
+        {
+          "action": "paper_rustle",
+          "at_s": 2.9,
+          "intensity": 0.55,
+          "screen_x": 0.1
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "scene_intent": "Dawn on the river: a lantern is lit and set adrift",
+      "duration_s": 7,
+      "environment": "river_dawn",
+      "mood": "calm",
+      "intensity": 0.35,
+      "dialogue": [
+        {
+          "speaker": "Courier",
+          "at_s": 5.2,
+          "duration_s": 1.5,
+          "line": "Then we begin again."
+        }
+      ],
+      "actions": [
+        {
+          "action": "match_strike",
+          "at_s": 1.2,
+          "intensity": 0.7,
+          "screen_x": 0.0
+        },
+        {
+          "action": "bird_flutter",
+          "at_s": 3.0,
+          "intensity": 0.5,
+          "screen_x": -0.6
+        },
+        {
+          "action": "splash",
+          "at_s": 4.0,
+          "intensity": 0.45,
+          "screen_x": 0.4
+        }
+      ],
+      "music": {
+        "style": "warm piano and strings resolve",
+        "intensity": 0.5
+      }
+    }
+  ]
+}
