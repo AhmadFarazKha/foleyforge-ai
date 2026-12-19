@@ -1,0 +1,23 @@
+{
+  "project": "The Night Ferry Bell (original fictional short)",
+  "scenes": 6,
+  "total_duration_s": 44.0,
+  "ambience_layers": 17,
+  "foley_events": 20,
+  "music_cues": 3,
+  "dialogue_lines": 6,
+  "dialogue_seconds": 12.5,
+  "qc_score": 94.0,
+  "qc_grade": "A",
+  "sync_coverage": 1.0,
+  "events_per_minute": 27.3,
+  "cues_readable": "20/20",
+  "integrated_lufs_estimate": -16.49,
+  "final_lufs_estimate": -14.0,
+  "flags": [
+    "foley_masking_risk"
+  ],
+  "manifests": 4,
+  "runtime_ms": 1.19,
+  "tests": 44
+}

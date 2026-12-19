@@ -1,0 +1,13 @@
+FoleyForge AI — The Night Ferry Bell (original fictional short)
+6 scenes, 44s, 17 ambience layers, 20 foley events, 3 music cues
+  S01 rain_street    8s  foley=3  dialogue=1
+  S02 interior_room  7s  foley=3  dialogue=1
+  S03 market_day     7s  foley=4  dialogue=1
+  S04 harbour        8s  foley=4  dialogue=1
+  S05 train_station  7s  foley=3  dialogue=1
+  S06 river_dawn     7s  foley=3  dialogue=1
+Ducking: 12.5s under dialogue, music -6 dB
+Loudness: final estimate -14.0 LUFS (target -14)
+QC 94/100 grade A, sync coverage 100%, 20/20 cues readable
+  ! foley_masking_risk: thunder at 26.70s, -3.8 dB, overlaps dialogue; ducked in the mix plan
+Wrote plan, report and 4 manifests to outputs/

@@ -1,0 +1,112 @@
+{
+  "backend": "ffmpeg-mix",
+  "note": "Run only after a backend has rendered stems/<job_id>.wav. Dialogue stem is added as a further input and the ducking points below become a volume envelope / sidechain in your DAW or ffmpeg filter. Commands are data; FoleyForge never executes them.",
+  "stem_count": 40,
+  "total_duration_s": 44.0,
+  "loudnorm": {
+    "integrated_lufs": -14.0,
+    "true_peak_dbtp": -1.0,
+    "lra": 11
+  },
+  "music_ducking_points": [
+    {
+      "t_s": 3.75,
+      "gain_db": 0.0
+    },
+    {
+      "t_s": 4.0,
+      "gain_db": -6.0
+    },
+    {
+      "t_s": 6.0,
+      "gain_db": -6.0
+    },
+    {
+      "t_s": 6.6,
+      "gain_db": 0.0
+    },
+    {
+      "t_s": 9.95,
+      "gain_db": 0.0
+    },
+    {
+      "t_s": 10.2,
+      "gain_db": -6.0
+    },
+    {
+      "t_s": 13.0,
+      "gain_db": -6.0
+    },
+    {
+      "t_s": 13.6,
+      "gain_db": 0.0
+    },
+    {
+      "t_s": 18.75,
+      "gain_db": 0.0
+    },
+    {
+      "t_s": 19.0,
+      "gain_db": -6.0
+    },
+    {
+      "t_s": 20.6,
+      "gain_db": -6.0
+    },
+    {
+      "t_s": 21.2,
+      "gain_db": 0.0
+    },
+    {
+      "t_s": 25.95,
+      "gain_db": 0.0
+    },
+    {
+      "t_s": 26.2,
+      "gain_db": -6.0
+    },
+    {
+      "t_s": 28.6,
+      "gain_db": -6.0
+    },
+    {
+      "t_s": 29.2,
+      "gain_db": 0.0
+    },
+    {
+      "t_s": 33.15,
+      "gain_db": 0.0
+    },
+    {
+      "t_s": 33.4,
+      "gain_db": -6.0
+    },
+    {
+      "t_s": 35.6,
+      "gain_db": -6.0
+    },
+    {
+      "t_s": 36.2,
+      "gain_db": 0.0
+    },
+    {
+      "t_s": 41.95,
+      "gain_db": 0.0
+    },
+    {
+      "t_s": 42.2,
+      "gain_db": -6.0
+    },
+    {
+      "t_s": 43.7,
+      "gain_db": -6.0
+    },
+    {
+      "t_s": 44.3,
+      "gain_db": 0.0
+    }
+  ],
+  "commands": [
+    "ffmpeg -i stems/S01-amb-rain_base.wav -i stems/S01-amb-roof_detail.wav -i stems/S01-amb-distant_traffic.wav -i stems/S02-amb-room_tone.wav -i stems/S02-amb-window_detail.wav -i stems/S03-amb-crowd_base.wav -i stems/S03-amb-stall_detail.wav -i stems/S03-amb-distant_calls.wav -i stems/S04-amb-water_base.wav -i stems/S04-amb-rigging_detail.wav -i stems/S04-amb-distant_gulls.wav -i stems/S05-amb-hall_base.wav -i stems/S05-amb-platform_detail.wav -i stems/S05-amb-distant_brakes.wav -i stems/S06-amb-river_base.wav -i stems/S06-amb-reeds_detail.wav -i stems/S06-amb-distant_birds.wav -i stems/S01-fx01-umbrella_open.wav -i stems/S01-fx02-footsteps_gravel.wav -i stems/S01-fx03-bicycle_bell.wav -i stems/S02-fx04-keys_jangle.wav -i stems/S02-fx05-paper_rustle.wav -i stems/S02-fx06-glass_clink.wav -i stems/S03-fx07-footsteps_gravel.wav -i stems/S03-fx08-cloth_rustle.wav -i stems/S03-fx09-glass_clink.wav -i stems/S03-fx10-whoosh.wav -i stems/S04-fx11-bell.wav -i stems/S04-fx12-footsteps_wood.wav -i stems/S04-fx13-thunder.wav -i stems/S04-fx14-splash.wav -i stems/S05-fx15-metal_clang.wav -i stems/S05-fx16-zipper.wav -i stems/S05-fx17-paper_rustle.wav -i stems/S06-fx18-match_strike.wav -i stems/S06-fx19-bird_flutter.wav -i stems/S06-fx20-splash.wav -i stems/S02-music.wav -i stems/S04-music.wav -i stems/S06-music.wav -filter_complex \"[0:a]adelay=0|0,volume=1.3dB,pan=stereo|c0=1.0*c0|c1=1.0*c1[s0];[1:a]adelay=0|0,volume=-4.7dB,pan=stereo|c0=1.0*c0|c1=0.837*c1[s1];[2:a]adelay=0|0,volume=-10.7dB,pan=stereo|c0=0.775*c0|c1=1.0*c1[s2];[3:a]adelay=8000|8000,volume=-7.6dB,pan=stereo|c0=1.0*c0|c1=1.0*c1[s3];[4:a]adelay=8000|8000,volume=-15.6dB,pan=stereo|c0=0.775*c0|c1=1.0*c1[s4];[5:a]adelay=15000|15000,volume=1.7dB,pan=stereo|c0=1.0*c0|c1=1.0*c1[s5];[6:a]adelay=15000|15000,volume=-5.3dB,pan=stereo|c0=0.837*c0|c1=1.0*c1[s6];[7:a]adelay=15000|15000,volume=-11.3dB,pan=stereo|c0=1.0*c0|c1=0.707*c1[s7];[8:a]adelay=22000|22000,volume=0.0dB,pan=stereo|c0=1.0*c0|c1=1.0*c1[s8];[9:a]adelay=22000|22000,volume=-6.0dB,pan=stereo|c0=0.775*c0|c1=1.0*c1[s9];[10:a]adelay=22000|22000,volume=-11.0dB,pan=stereo|c0=1.0*c0|c1=0.707*c1[s10];[11:a]adelay=30000|30000,volume=-2.0dB,pan=stereo|c0=1.0*c0|c1=1.0*c1[s11];[12:a]adelay=30000|30000,volume=-9.0dB,pan=stereo|c0=1.0*c0|c1=0.837*c1[s12];[13:a]adelay=30000|30000,volume=-14.0dB,pan=stereo|c0=0.707*c0|c1=1.0*c1[s13];[14:a]adelay=37000|37000,volume=-5.9dB,pan=stereo|c0=1.0*c0|c1=1.0*c1[s14];[15:a]adelay=37000|37000,volume=-12.9dB,pan=stereo|c0=1.0*c0|c1=0.775*c1[s15];[16:a]adelay=37000|37000,volume=-15.9dB,pan=stereo|c0=0.707*c0|c1=1.0*c1[s16];[17:a]adelay=770|770,volume=-8.6dB,pan=stereo|c0=1.0*c0|c1=0.775*c1[s17];[18:a]adelay=1980|1980,volume=-10.8dB,pan=stereo|c0=1.0*c0|c1=0.894*c1[s18];[19:a]adelay=6790|6790,volume=-11.0dB,pan=stereo|c0=0.548*c0|c1=1.0*c1[s19];[20:a]adelay=8590|8590,volume=-13.0dB,pan=stereo|c0=0.837*c0|c1=1.0*c1[s20];[21:a]adelay=9370|9370,volume=-12.8dB,pan=stereo|c0=1.0*c0|c1=1.0*c1[s21];[22:a]adelay=13590|13590,volume=-13.2dB,pan=stereo|c0=1.0*c0|c1=0.707*c1[s22];[23:a]adelay=15480|15480,volume=-8.4dB,pan=stereo|c0=1.0*c0|c1=0.632*c1[s23];[24:a]adelay=17580|17580,volume=-13.8dB,pan=stereo|c0=0.949*c0|c1=1.0*c1[s24];[25:a]adelay=18390|18390,volume=-9.6dB,pan=stereo|c0=0.707*c0|c1=1.0*c1[s25];[26:a]adelay=20720|20720,volume=-7.6dB,pan=stereo|c0=0.447*c0|c1=1.0*c1[s26];[27:a]adelay=22980|22980,volume=-5.4dB,pan=stereo|c0=0.894*c0|c1=1.0*c1[s27];[28:a]adelay=24380|24380,volume=-11.8dB,pan=stereo|c0=1.0*c0|c1=0.837*c1[s28];[29:a]adelay=26700|26700,volume=-3.8dB,pan=stereo|c0=1.0*c0|c1=1.0*c1[s29];[30:a]adelay=28980|28980,volume=-8.8dB,pan=stereo|c0=0.632*c0|c1=1.0*c1[s30];[31:a]adelay=30690|30690,volume=-6.8dB,pan=stereo|c0=1.0*c0|c1=0.548*c1[s31];[32:a]adelay=32180|32180,volume=-14.0dB,pan=stereo|c0=1.0*c0|c1=1.0*c1[s32];[33:a]adelay=32870|32870,volume=-13.4dB,pan=stereo|c0=0.949*c0|c1=1.0*c1[s33];[34:a]adelay=38150|38150,volume=-7.6dB,pan=stereo|c0=1.0*c0|c1=1.0*c1[s34];[35:a]adelay=39970|39970,volume=-12.0dB,pan=stereo|c0=1.0*c0|c1=0.632*c1[s35];[36:a]adelay=40980|40980,volume=-10.6dB,pan=stereo|c0=0.775*c0|c1=1.0*c1[s36];[37:a]adelay=8000|8000,volume=-6.8dB,pan=stereo|c0=1.0*c0|c1=1.0*c1[s37];[38:a]adelay=22000|22000,volume=-5.2dB,pan=stereo|c0=1.0*c0|c1=1.0*c1[s38];[39:a]adelay=37000|37000,volume=-6.0dB,pan=stereo|c0=1.0*c0|c1=1.0*c1[s39];[s0][s1][s2][s3][s4][s5][s6][s7][s8][s9][s10][s11][s12][s13][s14][s15][s16][s17][s18][s19][s20][s21][s22][s23][s24][s25][s26][s27][s28][s29][s30][s31][s32][s33][s34][s35][s36][s37][s38][s39]amix=inputs=40:normalize=0,loudnorm=I=-14.0:TP=-1.0:LRA=11[out]\" -map \"[out]\" -c:a pcm_s24le mix_master.wav"
+  ]
+}

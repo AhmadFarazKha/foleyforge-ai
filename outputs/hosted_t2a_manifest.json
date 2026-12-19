@@ -1,0 +1,726 @@
+{
+  "backend": "hosted-text-to-audio",
+  "note": "Generic hosted text-to-audio request shape. Replace the model id and endpoint with your provider's; FoleyForge sends nothing itself.",
+  "requests": [
+    {
+      "job_id": "S01-amb-rain_base",
+      "stem": "ambience",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "steady monsoon rain on wet asphalt, city street, tense mood, seamless loop",
+        "duration_s": 8.0,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 1725645417
+      },
+      "timeline_start_s": 0.0,
+      "gain_db": 1.3,
+      "pan": 0.0,
+      "loop_in_mix": true
+    },
+    {
+      "job_id": "S01-amb-roof_detail",
+      "stem": "ambience",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "rain drumming on tin shop awnings, close detail, tense mood, seamless loop",
+        "duration_s": 8.0,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 440303327
+      },
+      "timeline_start_s": 0.0,
+      "gain_db": -4.7,
+      "pan": -0.3,
+      "loop_in_mix": true
+    },
+    {
+      "job_id": "S01-amb-distant_traffic",
+      "stem": "ambience",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "distant traffic hiss and occasional horn, far away, tense mood, seamless loop",
+        "duration_s": 8.0,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 1688902855
+      },
+      "timeline_start_s": 0.0,
+      "gain_db": -10.7,
+      "pan": 0.4,
+      "loop_in_mix": true
+    },
+    {
+      "job_id": "S02-amb-room_tone",
+      "stem": "ambience",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "quiet interior room tone, soft air, faint building hum, warm mood, seamless loop",
+        "duration_s": 7.0,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 132658403
+      },
+      "timeline_start_s": 8.0,
+      "gain_db": -7.6,
+      "pan": 0.0,
+      "loop_in_mix": true
+    },
+    {
+      "job_id": "S02-amb-window_detail",
+      "stem": "ambience",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "muffled street sound through a closed window, warm mood, seamless loop",
+        "duration_s": 7.0,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 405527388
+      },
+      "timeline_start_s": 8.0,
+      "gain_db": -15.6,
+      "pan": 0.4,
+      "loop_in_mix": true
+    },
+    {
+      "job_id": "S03-amb-crowd_base",
+      "stem": "ambience",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "busy outdoor market crowd murmur, no clear words, urgent mood, seamless loop",
+        "duration_s": 7.0,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 326762241
+      },
+      "timeline_start_s": 15.0,
+      "gain_db": 1.7,
+      "pan": 0.0,
+      "loop_in_mix": true
+    },
+    {
+      "job_id": "S03-amb-stall_detail",
+      "stem": "ambience",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "crates, cloth and metal stall sounds nearby, urgent mood, seamless loop",
+        "duration_s": 7.0,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 1005070202
+      },
+      "timeline_start_s": 15.0,
+      "gain_db": -5.3,
+      "pan": 0.3,
+      "loop_in_mix": true
+    },
+    {
+      "job_id": "S03-amb-distant_calls",
+      "stem": "ambience",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "distant vendor calls, unintelligible, far away, urgent mood, seamless loop",
+        "duration_s": 7.0,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 484035136
+      },
+      "timeline_start_s": 15.0,
+      "gain_db": -11.3,
+      "pan": -0.5,
+      "loop_in_mix": true
+    },
+    {
+      "job_id": "S04-amb-water_base",
+      "stem": "ambience",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "harbour water lapping against wooden hulls, tense mood, seamless loop",
+        "duration_s": 8.0,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 1368856910
+      },
+      "timeline_start_s": 22.0,
+      "gain_db": 0.0,
+      "pan": 0.0,
+      "loop_in_mix": true
+    },
+    {
+      "job_id": "S04-amb-rigging_detail",
+      "stem": "ambience",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "ropes and rigging creaking, metal fittings clinking, tense mood, seamless loop",
+        "duration_s": 8.0,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 54921496
+      },
+      "timeline_start_s": 22.0,
+      "gain_db": -6.0,
+      "pan": 0.4,
+      "loop_in_mix": true
+    },
+    {
+      "job_id": "S04-amb-distant_gulls",
+      "stem": "ambience",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "distant gulls over a harbour, sparse, tense mood, seamless loop",
+        "duration_s": 8.0,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 2082219779
+      },
+      "timeline_start_s": 22.0,
+      "gain_db": -11.0,
+      "pan": -0.5,
+      "loop_in_mix": true
+    },
+    {
+      "job_id": "S05-amb-hall_base",
+      "stem": "ambience",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "large reverberant train station hall, crowd wash, neutral mood, seamless loop",
+        "duration_s": 7.0,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 1253663049
+      },
+      "timeline_start_s": 30.0,
+      "gain_db": -2.0,
+      "pan": 0.0,
+      "loop_in_mix": true
+    },
+    {
+      "job_id": "S05-amb-platform_detail",
+      "stem": "ambience",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "luggage wheels and footsteps on stone platform, neutral mood, seamless loop",
+        "duration_s": 7.0,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 418116283
+      },
+      "timeline_start_s": 30.0,
+      "gain_db": -9.0,
+      "pan": -0.3,
+      "loop_in_mix": true
+    },
+    {
+      "job_id": "S05-amb-distant_brakes",
+      "stem": "ambience",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "distant train brakes and announcements, unintelligible, neutral mood, seamless loop",
+        "duration_s": 7.0,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 1858899964
+      },
+      "timeline_start_s": 30.0,
+      "gain_db": -14.0,
+      "pan": 0.5,
+      "loop_in_mix": true
+    },
+    {
+      "job_id": "S06-amb-river_base",
+      "stem": "ambience",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "wide slow river at dawn, gentle water movement, calm mood, seamless loop",
+        "duration_s": 7.0,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 1239634444
+      },
+      "timeline_start_s": 37.0,
+      "gain_db": -5.9,
+      "pan": 0.0,
+      "loop_in_mix": true
+    },
+    {
+      "job_id": "S06-amb-reeds_detail",
+      "stem": "ambience",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "reeds and grasses moving in light breeze, calm mood, seamless loop",
+        "duration_s": 7.0,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 1013395484
+      },
+      "timeline_start_s": 37.0,
+      "gain_db": -12.9,
+      "pan": -0.4,
+      "loop_in_mix": true
+    },
+    {
+      "job_id": "S06-amb-distant_birds",
+      "stem": "ambience",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "sparse distant dawn birds over water, calm mood, seamless loop",
+        "duration_s": 7.0,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 82199255
+      },
+      "timeline_start_s": 37.0,
+      "gain_db": -15.9,
+      "pan": 0.5,
+      "loop_in_mix": true
+    },
+    {
+      "job_id": "S01-fx01-umbrella_open",
+      "stem": "foley",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "umbrella snapping open in rain, fabric and ribs",
+        "duration_s": 0.8,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 1523587169
+      },
+      "timeline_start_s": 0.77,
+      "gain_db": -8.6,
+      "pan": -0.4,
+      "loop_in_mix": false
+    },
+    {
+      "job_id": "S01-fx02-footsteps_gravel",
+      "stem": "foley",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "footsteps crunching on wet gravel, close",
+        "duration_s": 1.6,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 116029182
+      },
+      "timeline_start_s": 1.98,
+      "gain_db": -10.8,
+      "pan": -0.2,
+      "loop_in_mix": false
+    },
+    {
+      "job_id": "S01-fx03-bicycle_bell",
+      "stem": "foley",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "a bicycle bell ringing twice, bright",
+        "duration_s": 0.9,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 342268263
+      },
+      "timeline_start_s": 6.79,
+      "gain_db": -11.0,
+      "pan": 0.7,
+      "loop_in_mix": false
+    },
+    {
+      "job_id": "S02-fx04-keys_jangle",
+      "stem": "foley",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "a bunch of keys jangling in a hand",
+        "duration_s": 0.8,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 2033882860
+      },
+      "timeline_start_s": 8.59,
+      "gain_db": -13.0,
+      "pan": 0.3,
+      "loop_in_mix": false
+    },
+    {
+      "job_id": "S02-fx05-paper_rustle",
+      "stem": "foley",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "paper letter being unfolded and smoothed, close",
+        "duration_s": 1.2,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 601524021
+      },
+      "timeline_start_s": 9.37,
+      "gain_db": -12.8,
+      "pan": 0.0,
+      "loop_in_mix": false
+    },
+    {
+      "job_id": "S02-fx06-glass_clink",
+      "stem": "foley",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "two glass cups clinking together, bright",
+        "duration_s": 0.5,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 721569361
+      },
+      "timeline_start_s": 13.59,
+      "gain_db": -13.2,
+      "pan": -0.5,
+      "loop_in_mix": false
+    },
+    {
+      "job_id": "S03-fx07-footsteps_gravel",
+      "stem": "foley",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "footsteps crunching on wet gravel, close",
+        "duration_s": 1.6,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 260490480
+      },
+      "timeline_start_s": 15.48,
+      "gain_db": -8.4,
+      "pan": -0.6,
+      "loop_in_mix": false
+    },
+    {
+      "job_id": "S03-fx08-cloth_rustle",
+      "stem": "foley",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "heavy coat fabric rustling as someone turns",
+        "duration_s": 0.9,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 1941283977
+      },
+      "timeline_start_s": 17.58,
+      "gain_db": -13.8,
+      "pan": 0.1,
+      "loop_in_mix": false
+    },
+    {
+      "job_id": "S03-fx09-glass_clink",
+      "stem": "foley",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "two glass cups clinking together, bright",
+        "duration_s": 0.5,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 1663051141
+      },
+      "timeline_start_s": 18.39,
+      "gain_db": -9.6,
+      "pan": 0.5,
+      "loop_in_mix": false
+    },
+    {
+      "job_id": "S03-fx10-whoosh",
+      "stem": "foley",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "fast air whoosh as something passes camera",
+        "duration_s": 0.7,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 1762638895
+      },
+      "timeline_start_s": 20.72,
+      "gain_db": -7.6,
+      "pan": 0.8,
+      "loop_in_mix": false
+    },
+    {
+      "job_id": "S04-fx11-bell",
+      "stem": "foley",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "a single deep ferry bell tolling, resonant",
+        "duration_s": 2.4,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 304235185
+      },
+      "timeline_start_s": 22.98,
+      "gain_db": -5.4,
+      "pan": 0.2,
+      "loop_in_mix": false
+    },
+    {
+      "job_id": "S04-fx12-footsteps_wood",
+      "stem": "foley",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "footsteps on old wooden floorboards, creaking",
+        "duration_s": 1.4,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 909129901
+      },
+      "timeline_start_s": 24.38,
+      "gain_db": -11.8,
+      "pan": -0.3,
+      "loop_in_mix": false
+    },
+    {
+      "job_id": "S04-fx13-thunder",
+      "stem": "foley",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "distant rolling thunder, long low rumble",
+        "duration_s": 3.5,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 338846238
+      },
+      "timeline_start_s": 26.7,
+      "gain_db": -3.8,
+      "pan": 0.0,
+      "loop_in_mix": false
+    },
+    {
+      "job_id": "S04-fx14-splash",
+      "stem": "foley",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "a stone splashing into river water",
+        "duration_s": 1.0,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 1125951548
+      },
+      "timeline_start_s": 28.98,
+      "gain_db": -8.8,
+      "pan": 0.6,
+      "loop_in_mix": false
+    },
+    {
+      "job_id": "S05-fx15-metal_clang",
+      "stem": "foley",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "metal gate clanging shut, ringing decay",
+        "duration_s": 1.3,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 984183327
+      },
+      "timeline_start_s": 30.69,
+      "gain_db": -6.8,
+      "pan": -0.7,
+      "loop_in_mix": false
+    },
+    {
+      "job_id": "S05-fx16-zipper",
+      "stem": "foley",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "a bag zipper pulled open, close detail",
+        "duration_s": 0.7,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 1887551282
+      },
+      "timeline_start_s": 32.18,
+      "gain_db": -14.0,
+      "pan": 0.0,
+      "loop_in_mix": false
+    },
+    {
+      "job_id": "S05-fx17-paper_rustle",
+      "stem": "foley",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "paper letter being unfolded and smoothed, close",
+        "duration_s": 1.2,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 829494075
+      },
+      "timeline_start_s": 32.87,
+      "gain_db": -13.4,
+      "pan": 0.1,
+      "loop_in_mix": false
+    },
+    {
+      "job_id": "S06-fx18-match_strike",
+      "stem": "foley",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "a match struck and flaring, close and dry",
+        "duration_s": 0.7,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 1420886769
+      },
+      "timeline_start_s": 38.15,
+      "gain_db": -7.6,
+      "pan": 0.0,
+      "loop_in_mix": false
+    },
+    {
+      "job_id": "S06-fx19-bird_flutter",
+      "stem": "foley",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "a bird bursting into flight, wings fluttering",
+        "duration_s": 1.1,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 960521360
+      },
+      "timeline_start_s": 39.97,
+      "gain_db": -12.0,
+      "pan": -0.6,
+      "loop_in_mix": false
+    },
+    {
+      "job_id": "S06-fx20-splash",
+      "stem": "foley",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "a stone splashing into river water",
+        "duration_s": 1.0,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 512175944
+      },
+      "timeline_start_s": 40.98,
+      "gain_db": -10.6,
+      "pan": 0.4,
+      "loop_in_mix": false
+    },
+    {
+      "job_id": "S02-music",
+      "stem": "music",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "soft solo piano, warm underscore, no vocals, seamless loop",
+        "duration_s": 7.0,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 557424081
+      },
+      "timeline_start_s": 8.0,
+      "gain_db": -6.8,
+      "pan": 0.0,
+      "loop_in_mix": true
+    },
+    {
+      "job_id": "S04-music",
+      "stem": "music",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "low strings swell, tense underscore, no vocals, seamless loop",
+        "duration_s": 8.0,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 1122609387
+      },
+      "timeline_start_s": 22.0,
+      "gain_db": -5.2,
+      "pan": 0.0,
+      "loop_in_mix": true
+    },
+    {
+      "job_id": "S06-music",
+      "stem": "music",
+      "method": "POST",
+      "endpoint": "/v1/audio/generations",
+      "body": {
+        "model": "hosted-text-to-audio",
+        "prompt": "warm piano and strings resolve, calm underscore, no vocals, seamless loop",
+        "duration_s": 7.0,
+        "output_format": "wav",
+        "sample_rate": 48000,
+        "seed": 1433844162
+      },
+      "timeline_start_s": 37.0,
+      "gain_db": -6.0,
+      "pan": 0.0,
+      "loop_in_mix": true
+    }
+  ]
+}
